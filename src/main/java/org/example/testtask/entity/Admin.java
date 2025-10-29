@@ -6,9 +6,11 @@ import lombok.*;
 @Getter
 @AllArgsConstructor
 @NoArgsConstructor
-public class AdminCompany {
+public class Admin {
 
+    private int id;
     private String login;
     private String password;
+    private String companyid;
 
 }
