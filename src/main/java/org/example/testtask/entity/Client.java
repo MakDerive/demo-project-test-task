@@ -11,7 +11,7 @@ import lombok.Setter;
 @NoArgsConstructor
 public class Client {
 
-    private Long id;
+    private int id;
     private String fio;
     private String phoneMask;
 
